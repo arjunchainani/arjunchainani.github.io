@@ -8,7 +8,8 @@ function App() {
   const aboutMeInfo = [
     "I'm an undergraduate studying Computer Engineering at the University of Illinois Urbana-Champaign.",
     "I'm experienced in and deeply passionate about robotics, machine learning, and space, and I aspire to spend my career engineering intelligent systems to enable human space exploration.",
-    "I'm currently interning at SpaceX, where I'm working on launch hardware for Starship, and have previously interned on Rivian's self-driving team and multiple astrophysics research groups at Illinois' National Center for Supercomputing Applications (NCSA).",
+    "I've previously interned at SpaceX (launch hardware for Starship) and Rivian (middleware infrastructure for self-driving), and am a part of multiple computational astrophysics research groups at Illinois' National Center for Supercomputing Applications (NCSA).",
+    // "I'm currently interning at SpaceX, where I'm working on launch hardware for Starship, and have previously interned on Rivian's self-driving team and multiple astrophysics research groups at Illinois' National Center for Supercomputing Applications (NCSA).",
     "For more information on my skills, projects, and experience, check out my online profiles/resume below, or contact me through email at arjun.k.chainani@gmail.com!",
   ];
 
@@ -125,30 +126,30 @@ function App() {
           styling="findme_card"
           child_styling="findme_text"
         >
-          <a
-            href="mailto:arjun.k.chainani@gmail.com"
-            target="_blank"
-            className="link"
-            style={{ textDecoration: "underline" , color: "white"}}
-          >
-            Email
-          </a>
-          <span>&nbsp;&#x2022;&nbsp;</span>
-          <a href="https://www.linkedin.com/in/arjun-chainani/" className="link" target="_blank" style={{ textDecoration: "underline", color: "white" }}>
-            Linkedin        
-          </a>
-          <span>&nbsp;&#x2022;&nbsp;</span>
-          <a href="https://github.com/arjunchainani" className="link" target="_blank" style={{ textDecoration: "underline", color: "white" }}>
-            GitHub
-          </a>
-          {/* <a href="https://www.kaggle.com/arjunc10/code" target="_blank" style={{ textDecoration: "none" }}>
+          <a href="mailto:arjun.k.chainani@gmail.com" target="_blank" style={{ textDecoration: "none" }}>
             <img
-              src="/assets/logos/kaggle.png"
-              height="125px"
-              width="140px"
+              src="/assets/logos/email_white.png"
+              height="60px"
+              // width="140px"
               className="findme_img img1"
             ></img>
-          </a> */}
+          </a>
+          <a href="https://www.linkedin.com/in/arjun-chainani/" target="_blank" style={{ textDecoration: "none" }}>
+            <img
+              src="/assets/logos/linkedin_white.png"
+              height="80px"
+              // width="140px"
+              className="findme_img img1"
+            ></img>
+          </a>
+          <a href="https://github.com/arjunchainani" target="_blank" style={{ textDecoration: "none" }}>
+            <img
+              src="/assets/logos/github_white.png"
+              height="80px"
+              // width="140px"
+              className="findme_img img1"
+            ></img>
+          </a>
         </Card>
       </div>
       <div className="content_sections">

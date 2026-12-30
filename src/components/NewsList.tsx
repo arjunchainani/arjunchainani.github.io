@@ -9,6 +9,12 @@ const News = [
     //     link: 'https://www.google.com/',
     // },
     {
+        headline: "Completed internship at SpaceX!",
+        date: "Dec 18, 2026",
+        description: "I spent my Fall 2026 interning at SpaceX on the Starship Launch Hardware team, working on controls for heat shield tile manufacturing at the Cape! It was an honor to contribute to the Starship program, and experience some critical launches and milestones!",
+        image_path: "/assets/spacex.jpeg",
+    },
+    {
         headline: "Completed internship at Rivian!",
         date: "Aug 14, 2026",
         description: "I interned at Rivian during Summer 2026 on the Autonomy Middleware team in the Bay Area! I had a great time working on ML inference software for orchestrating multi-model perception pipelines on vehicle GPUs and accelerating the development of Rivian's self-driving platform!",
@@ -17,7 +23,7 @@ const News = [
     {
         headline: "Competed at 2026 NASA Lunabotics Robotic Mining Challenge",
         date: "May 22, 2026",
-        description: "As President of UIUC's Illinois Robotics in Space RSO, I led the 40-member team to design and build an autonomous lunar rover for in-situ resource utilization (ISRU) in an artificial lunar environment. In our first nationals appearance in 7 years, our team placed 19th in berm construction, 7th in Systems Engineering, and won NASA's inaugural Rocket Award!",
+        description: "As President of UIUC's Illinois Robotics in Space RSO, I led the 40-member team to design and build an autonomous lunar rover for in-situ resource utilization (ISRU) in an artificial lunar environment. In our first nationals appearance in 7 years, our team placed 19th in berm construction, 7th in Systems Engineering, and won NASA's inaugural Rocket Award at Kennedy Space Center, Florida!",
         image_path: "/assets/lunabotics_2026.jpg",
         link: "https://www.nasa.gov/centers-and-facilities/kennedy/nasas-2026-lunabotics-winning-student-teams-engineering-lunar-future/"
     },

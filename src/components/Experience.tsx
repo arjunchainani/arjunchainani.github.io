@@ -19,7 +19,7 @@ const ExperienceTimeline = [
         location: "Cape Canaveral, FL",
         description: "Automating manufacturing of Starship launch hardware to help enable Starship rocket launches at the Cape.",
         skills: ['PLCs', 'Robot Control', 'Sensors', 'Actuators'],
-        date: "Sep 2026 - Present"
+        date: "Sep 2026 - Dec 2026"
     },
     {
         id: 2,
